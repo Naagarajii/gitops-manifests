@@ -8,6 +8,6 @@ class HelloControllerTest {
 
     @Test
     void helloReturnsGreeting() {
-        assertEquals("Hello, World!", new HelloController().hello());
+        assertEquals("Hello, GitOps!", new HelloController().hello());
     }
 }
